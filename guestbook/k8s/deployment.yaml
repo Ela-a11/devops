@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/ela-a11/guestbook:v1
+          image: ghcr.io/ela-a11/guestbook:f952c8f
           ports:
             - containerPort: 5000
           envFrom:
