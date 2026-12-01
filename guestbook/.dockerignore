@@ -8,3 +8,9 @@ venv/
 README.md
 compose.yaml
 .env
+
+k8s/
+__pycache__/
+*.pyc
+.env
+.git
